@@ -1,0 +1,23 @@
+{
+  "name": "MCServerHost",
+  "short_name": "MCServerHost",
+  "description": "A free Minecraft server and paid plans from 2 GB to 64 GB, with DDoS protection, instant setup and a full control panel.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#0A0A0A",
+  "theme_color": "#1AD76F",
+  "icons": [
+    {
+      "src": "/assets/images/mark-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/images/mark-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
